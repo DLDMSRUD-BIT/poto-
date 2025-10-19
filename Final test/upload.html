@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘의 사진 업로드 - Photo Collection</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+       
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <ul>
+                <li><a href="main.html">홈</a></li>
+                <li><a href="about.html">소개</a></li>
+                <li><a href="upload.html" class="active">오늘의 사진</a></li>
+                <li><a href="signup.html">sign up</a></li>
+            </ul>
+        </nav>
+        <main>
+            <h1>오늘의 사진 업로드</h1>
+            <form class="upload-form" action="#" method="post" enctype="multipart/form-data">
+                <h2>3개의 사진을 선택해주세요</h2>
+                <div class="file-input">
+                    <label for="photo1">사진 1:</label>
+                    <input type="file" id="photo1" name="photo1" accept="image/*" required>
+                </div>
+                <div class="file-input">
+                    <label for="photo2">사진 2:</label>
+                    <input type="file" id="photo2" name="photo2" accept="image/*" required>
+                </div>
+                <div class="file-input">
+                    <label for="photo3">사진 3:</label>
+                    <input type="file" id="photo3" name="photo3" accept="image/*" required>
+                </div>
+                <button type="submit" class="submit-btn">업로드</button>
+            </form>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

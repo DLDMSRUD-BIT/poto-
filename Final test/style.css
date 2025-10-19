@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500&display=swap');
+/*폰트 가져오기*/
+body {
+    font-family: 'Noto Serif KR', serif;
+    background-color: #faf3e7;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+nav {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+nav ul {                    
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover, nav ul li a.active {  /*내비게이션 속 설정들*/
+    color: #333;
+}
+/*.active**는 특정 링크가 활성 상태일 때 적용되는 클래스
+JavaScript로 현재 페이지와 일치하는 링크에 자동으로 추가 CSS에서 이를 통해 활성화된 링크의 스타일을 지정*/
+main {
+    padding-top: 100px;
+    padding-bottom: 50px;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 300;
+    text-align: center;
+    margin-bottom: 40px;
+}
+/*photo*/
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+    transition: transform 0.3s ease;
+}
+
+.photo-item {
+    /*text-align: center;*/
+    transform: translateY(-5px);
+}
+
+.photo-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.photo-item:hover img {
+    transform: scale(1.05);
+}
+
+.photo-item p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #666;
+}
+/*소개글 about*/
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.tagline {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+}
+/* signup */
+
+.signup-content {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.signup-form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.signup-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.signup-form button:hover {
+    background-color: #555;
+}
+/*upload*/
+.upload-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.upload-form h2 {
+    margin-bottom: 20px;
+}
+.file-input {
+    margin-bottom: 15px;
+}
+.file-input label {
+    display: block;
+    margin-bottom: 5px;
+}
+.submit-btn {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.submit-btn:hover {
+    background-color: #555;
+}
+body {
+    font-family: serif;
+    background-color: #fdf6f0;
+}
+
+.navigation {
+    position: fixed;
+    top: 0;
+    right: 0;
+    padding: 20px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #666;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #333;
+}
+/* join*/
+.join-content {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.join-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    resize: vertical;
+}
